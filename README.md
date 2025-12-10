@@ -1,4 +1,4 @@
-# Paulo RIcardo 
+# Paulo Ricardo 
 **`Desenvolvedor FrontEnd`**
 
 Sou Estudante de Programação Frontend com uma base sólida em tecnologias modernas e uma ambição clara: evoluir rapidamente para a posição de Desenvolvedor Fullstack.
